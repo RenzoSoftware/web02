@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Helado de Fresa",
+    "description": "Delicioso helado artesanal con fresas frescas.",
+    "image": "/src/assets/img/fresa.jpg"
+  },
+  {
+    "title": "Helado de Mango",
+    "description": "Sabor tropical con trozos de mango natural.",
+    "image": "/src/assets/img/mango.jpg"
+  },
+  {
+    "title": "Helado de Chocolate",
+    "description": "Intenso sabor a cacao con textura cremosa.",
+    "image": "/src/assets/img/chocolate.jpg"
+  }
+]

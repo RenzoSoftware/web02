@@ -1,0 +1,42 @@
+body.dark {
+  --bg-color: #1e1e1e;
+  --text-color: #f0f0f0;
+  --accent-color: #ff69b4;
+  --card-bg: #2a2a2a;
+  --hover-color: #333;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: 'Segoe UI', sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.hero {
+  padding: 2rem;
+  text-align: center;
+  background-color: #3d3d3d;
+}
+.nav-links a {
+  color: var(--text-color);
+}
+
+.nav-links a:hover {
+  color: var(--accent-color);
+}
+
+.promo-card {
+  background-color: var(--card-bg);
+  box-shadow: 0 2px 6px rgba(255,255,255,0.05);
+}
+
+.promo-card:hover {
+  background-color: var(--hover-color);
+}
+
+button {
+  background-color: var(--accent-color);
+  color: #fff;
+}
+
+button:hover {
+  background-color: #ff85c1;
+}

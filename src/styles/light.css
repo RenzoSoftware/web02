@@ -1,0 +1,265 @@
+/* 🌞 Tema pastel claro */
+body.light {
+  --bg-color: #fefefe;
+  --text-color: #333;
+  --accent-color: #ffb6c1;
+  --card-bg: #ffffff;
+  --input-bg: #fff0f5;
+  --input-border: #ffc0cb;
+  --button-bg: #ffb6c1;
+  --button-hover: #ff8fa3;
+
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: 'Segoe UI', sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Animación base para entrada */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* 🧭 Header */
+.header {
+  background-color: var(--card-bg);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  transition: background-color 0.3s ease;
+}
+
+/* Navegación */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+.nav-links a {
+  color: var(--text-color);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+.nav-links a:hover {
+  color: var(--accent-color);
+}
+
+/* Botón de tema */
+.theme-toggle {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+.theme-toggle:hover {
+  transform: scale(1.1);
+}
+
+/* 🖼️ Hero */
+.hero {
+  padding: 2rem;
+  text-align: center;
+  background-color: #f7a8c8;
+}
+.hero-img {
+  max-width: 100%;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease;
+}
+.hero-img:hover {
+  transform: scale(1.02);
+}
+.hero-text h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  animation: fadeInUp 0.6s ease forwards;
+}
+.hero-text p {
+  font-size: 1.1rem;
+  color: #666;
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+/* 🍨 Promos */
+.promos {
+  padding: 2rem;
+}
+.promo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+.promo-card {
+  background-color: var(--card-bg);
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+.promo-card:hover {
+  transform: scale(1.03);
+  background-color: #fff0f5;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.promo-img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+}
+
+/* 📬 Contact */
+.contact {
+  padding: 2rem;
+}
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 400px;
+  margin: 0 auto;
+  background-color: var(--card-bg);
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  transition: box-shadow 0.3s ease;
+}
+.contact-form:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.contact-form input,
+.contact-form textarea {
+  padding: 0.8rem;
+  border: 1px solid var(--input-border);
+  border-radius: 6px;
+  background-color: var(--input-bg);
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: var(--accent-color);
+}
+.contact-form textarea {
+  resize: vertical;
+}
+.contact-form button {
+  background-color: var(--button-bg);
+  color: white;
+  border: none;
+  padding: 0.8rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+.contact-form button:hover {
+  background-color: var(--button-hover);
+  transform: scale(1.02);
+}
+
+/* 👤 Paneles */
+.user-panel,
+.promo-panel {
+  padding: 2rem;
+}
+.user-form,
+.promo-panel form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 400px;
+  margin-bottom: 2rem;
+}
+.user-form input,
+.promo-panel input {
+  padding: 0.6rem;
+  border: 1px solid var(--input-border);
+  border-radius: 6px;
+  background-color: var(--input-bg);
+  transition: border-color 0.3s ease;
+}
+.user-form input:focus,
+.promo-panel input:focus {
+  border-color: var(--accent-color);
+}
+.user-form button,
+.promo-panel button {
+  background-color: var(--button-bg);
+  color: white;
+  border: none;
+  padding: 0.6rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+.user-form button:hover,
+.promo-panel button:hover {
+  background-color: var(--button-hover);
+  transform: scale(1.02);
+}
+
+/* 🔐 Auth */
+.auth-form {
+  padding: 2rem;
+  max-width: 400px;
+  margin: 0 auto;
+  background-color: var(--card-bg);
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  transition: box-shadow 0.3s ease;
+}
+.auth-form:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.auth-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.auth-form input {
+  padding: 0.8rem;
+  border: 1px solid var(--input-border);
+  border-radius: 6px;
+  background-color: var(--input-bg);
+  transition: border-color 0.3s ease;
+}
+.auth-form input:focus {
+  border-color: var(--accent-color);
+}
+.auth-form button {
+  background-color: var(--button-bg);
+  color: white;
+  border: none;
+  padding: 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+.auth-form button:hover {
+  background-color: var(--button-hover);
+  transform: scale(1.02);
+}
+
+/* 🎞️ Keyframes */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
